@@ -1,0 +1,17 @@
+::selection {
+  color: aqua;
+  background-color: blue;
+}
+
+center {
+  margin: 50px;
+}
+
+h1 {
+  font-size: 95px !important;
+  font-weight: 700 !important;
+}
+
+div {
+  font-size: 45px !important;
+}
