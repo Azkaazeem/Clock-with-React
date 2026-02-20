@@ -2,7 +2,7 @@ import React from 'react'
 
 const Title = () => {
   return (
-    <div>
+    <div className='lead'>
         This is the clock that shows the times in pakistan at all Times..
     </div>
   )
